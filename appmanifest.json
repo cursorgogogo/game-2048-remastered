@@ -1,11 +1,14 @@
 {
-	"name": "2048 Remastered",
+	"name": "2048 Remastered - Classic Puzzle Game",
 	"short_name": "2048 Remastered",
-	"description": "2048 Remastered",
+	"description": "Play the classic 2048 number puzzle game. Combine tiles to reach 2048 and beyond. Free to play.",
 	"start_url": "index.html",
 	"display": "fullscreen",
 	"orientation": "portrait",
-	"background_color": "#ffffff",
+	"theme_color": "#000000",
+	"background_color": "#000000",
+	"categories": ["games", "puzzle", "entertainment"],
+	"lang": "en",
 	"icons": [
 		{
 			"src": "icons/icon-16.png",
